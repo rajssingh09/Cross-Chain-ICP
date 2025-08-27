@@ -1,0 +1,16 @@
+[package]
+name = "amm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ic-cdk = "0.15.0"         # ICP canister development kit
+ic-cdk-macros = "0.15.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_cbor = "0.11"
+serde_json = "1.0"
+candid = "0.10"           # for candid types
+icrc-ledger-types = "0.1.5"   # has ICRC-1/2 Ledger types
